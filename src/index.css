@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F5F7F4;
+  --color-card: #FFFFFF;
+  --color-ink: #16211B;
+  --color-muted: #5C6B62;
+  --color-line: #CBD5CD;
+  --color-forest: #0B5D3B;
+  --color-forest-soft: #E2EFE7;
+  --color-amber-focus: #A85A08;
+  --color-danger: #B3261E;
+  --color-danger-soft: #FBE8E6;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    font-size: 15px;
+    line-height: 1.5;
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--color-amber-focus);
+    outline-offset: 1px;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+  }
+
+  .print-container {
+    overflow: visible !important;
+    border: 0 !important;
+  }
+
+  .print-input {
+    border: 0 !important;
+    width: auto !important;
+    background: transparent !important;
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Doka / Gabasawa Collation Desk",
+  "description": "Hon. Mahmood Mamman Lagos Monitoring Team collation desk for polling unit to ward to LGA election tallies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
